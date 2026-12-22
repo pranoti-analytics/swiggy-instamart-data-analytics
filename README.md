@@ -48,3 +48,11 @@ The project includes two dashboard pages:
 
 ## Project Outcome
 This project demonstrates practical skills in SQL querying, business analysis, data modelling, DAX calculations and Power BI dashboard development.
+
+## Dashboard Preview
+
+### Page 1 – Business Overview
+![Business Overview](Dashboard_Page1.png)
+
+### Page 2 – Customer & Operations Analysis
+![Customer & Operations Analysis](Dashboard_Page2.png)
